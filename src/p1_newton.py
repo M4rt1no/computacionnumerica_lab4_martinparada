@@ -2,14 +2,12 @@ import csv
 import os
 
 
-def DifDiv(xi,dd=[]):
+def DifDiv(xi):
     if len(xi) == 1:
         return xi[0][1]
     
     dd1 = DifDiv(xi[0:len(xi)-1])
-    print("\n",dd1)
     dd2 = DifDiv(xi[1:len(xi)])
-    print(dd1, dd2)
     print((dd2-dd1)/(xi[-1][0]-xi[0][0]),"\n")
     return (dd2-dd1)/(xi[-1][0]-xi[0][0])
 
